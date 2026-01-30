@@ -60,9 +60,21 @@ public class Ventana extends JFrame {
                 lienzo.paintComponent(getGraphics());
             }
 
-
         });
 
+        new Thread(){
+            @Override
+            public void run() {
+                while(true){
+                    lienzo.repaint();
+                    try {
+                        sleep(100);
+                    } catch (InterruptedException e) {
+                        throw new RuntimeException(e);
+                    }
+                }
+            }
+        }.start();
     }
 
     public static void main(String[] args) {

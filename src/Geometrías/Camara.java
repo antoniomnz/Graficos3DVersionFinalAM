@@ -44,36 +44,31 @@ public class Camara extends Punto {
     }
 
     public void mueveIzquierda() {
-        this.muevete(this.vHorizontal.negado());
+        this.muevete(this.vHorizontal.negado().escalado(0.2));
     }
 
     public void mueveDerecha(){
-        this.muevete(this.vHorizontal);
+        this.muevete(this.vHorizontal.escalado(0.2));
     }
 
     public void mueveArriba() {
-        this.muevete(this.vVertical);
+        this.muevete(this.vVertical.escalado(0.2));
     }
 
-    public void mueveAbajo() {
-        this.muevete(this.vVertical.negado());;
-    }
+    public void mueveAbajo() { this.muevete(this.vVertical.negado().escalado(0.2));}
 
-    public void rotaIzquierda() {
-
-        this.rota(this.vProfundidad.escalado(0.2));
-    }
+    public void rotaIzquierda() { this.rota(this.vProfundidad.escalado(0.2));}
 
     public void rotaDerecha() {
-        this.rota(this.vProfundidad.escalado(-0.2));
+        this.rota(this.vProfundidad.negado().escalado(0.2));
     }
 
     public void mueveAtras(){
-        this.muevete(this.vProfundidad.negado());
+        this.muevete(this.vProfundidad.negado().escalado(0.2));
     }
 
     public void mueveAdelante(){
-        this.muevete(this.vProfundidad);
+        this.muevete(this.vProfundidad.escalado(0.2));
     }
 
     public void reinicia() {

@@ -9,13 +9,13 @@ public class Vector {
         this.y = y;
         this.z = z;
 
-        System.out.println("Constructor arreglo");
+        //System.out.println("Constructor arreglo");
 
     }
 
     Vector(double[] coords){
         this(coords[0], coords[1], coords[2]);
-        System.out.println("Constructor arreglo");
+        //System.out.println("Constructor arreglo");
     }
 
     Vector(Punto pOrigen, Punto pDestino){

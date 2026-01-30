@@ -7,6 +7,7 @@ import Geometrías.Punto;
 public class Cubo extends Cuerpo {
 
 
+
     Cubo(Punto[] puntos, Arista[] aristas){
         super(puntos, aristas);
      }
